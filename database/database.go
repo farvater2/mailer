@@ -17,7 +17,7 @@ func ConnectOrDie() *sqlx.DB {
 	}
 
 	port := 1521
-	connStr := go_ora.BuildUrl("10.128.86.52", port, "mailer", "mailer", "mailer", nil)
+	connStr := go_ora.BuildUrl("", port, "mailer", "mailer", "mailer", nil)
 	db, err := sqlx.Connect("oracle", connStr)
 	if err != nil {
 		log.Fatalln(err)
